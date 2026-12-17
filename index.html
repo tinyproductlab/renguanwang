@@ -431,192 +431,32 @@
   <button id="pwaBtn" class="pwa-btn icon-btn" style="display:none" title="安装应用" aria-label="安装应用"><span aria-hidden="true">📲</span><span id="pwaLabel" class="ib-label">安装应用</span></button>
   
   <button type="button" id="themeBtn" class="theme-btn" title="主题：自动（跟随系统），点击切换">🌗</button>
-  <select id="regionSel" class="region-sel" title="选择国家或地区">
-    <option value="">🌍 全部</option>
-    <option value="CN">🇨🇳 中国</option>
-    <option value="US">🇺🇸 United States</option>
-    <option value="CA">🇨🇦 Canada</option>
-    <option value="BR">🇧🇷 Brasil</option>
-    <option value="MX">🇲🇽 México</option>
-    <option value="AR">🇦🇷 Argentina</option>
-    <option value="AU">🇦🇺 Australia</option>
-    <option value="NZ">🇳🇿 New Zealand</option>
-    <option value="GB">🇬🇧 United Kingdom</option>
-    <option value="KR">🇰🇷 한국</option>
-    <option value="JP">🇯🇵 日本</option>
-    <option value="SG">🇸🇬 Singapore</option>
-    <option value="HK">🇭🇰 香港</option>
-    <option value="TW">🇹🇼 台灣</option>
-    <option value="TH">🇹🇭 ประเทศไทย</option>
-    <option value="VN">🇻🇳 Việt Nam</option>
-    <option value="MY">🇲🇾 Malaysia</option>
-    <option value="PH">🇵🇭 Pilipinas</option>
-    <option value="ID">🇮🇩 Indonesia</option>
-    <option value="IN">🇮🇳 भारत</option>
-    <option value="DE">🇩🇪 Deutschland</option>
-    <option value="FR">🇫🇷 France</option>
-    <option value="IT">🇮🇹 Italia</option>
-    <option value="ES">🇪🇸 España</option>
-    <option value="PT">🇵🇹 Portugal</option>
-    <option value="NL">🇳🇱 Nederland</option>
-    <option value="BE">🇧🇪 België</option>
-    <option value="AT">🇦🇹 Österreich</option>
-    <option value="PL">🇵🇱 Polska</option>
-    <option value="CZ">🇨🇿 Česko</option>
-    <option value="DK">🇩🇰 Danmark</option>
-    <option value="SE">🇸🇪 Sverige</option>
-    <option value="FI">🇫🇮 Suomi</option>
-    <option value="IE">🇮🇪 Ireland</option>
-    <option value="AE">🇦🇪 الإمارات</option>
-    <option value="SA">🇸🇦 السعودية</option>
-    <option value="TR">🇹🇷 Türkiye</option>
-    <option value="IL">🇮🇱 ישראל</option>
-    <option value="RU">🇷🇺 Россия</option>
-    <option value="NO">🇳🇴 Norge</option>
-    <option value="CH">🇨🇭 Schweiz</option>
-    <option value="GR">🇬🇷 Ελλάδα</option>
-    <option value="ZA">🇿🇦 South Africa</option>
-    <option value="EG">🇪🇬 مصر</option>
-    <option value="HU">🇭🇺 Magyarország</option>
-    <option value="RO">🇷🇴 România</option>
-    <option value="UA">🇺🇦 Україна</option>
-    <option value="HR">🇭🇷 Hrvatska</option>
-    <option value="LT">🇱🇹 Lietuva</option>
-    <option value="LV">🇱🇻 Latvija</option>
-    <option value="SI">🇸🇮 Slovenija</option>
-    <option value="IS">🇮🇸 Ísland</option>
-    <option value="BG">🇧🇬 България</option>
-    <option value="RS">🇷🇸 Србија</option>
-    <option value="CL">🇨🇱 Chile</option>
-    <option value="CO">🇨🇴 Colombia</option>
-    <option value="PE">🇵🇪 Perú</option>
-    <option value="NG">🇳🇬 Nigeria</option>
-    <option value="KE">🇰🇪 Kenya</option>
-    <option value="GH">🇬🇭 Ghana</option>
-    <option value="PK">🇵🇰 Pakistan</option>
-    <option value="BD">🇧🇩 বাংলাদেশ</option>
-    <option value="LK">🇱🇰 Sri Lanka</option>
-    <option value="KH">🇰🇭 កម្ពុជា</option>
-    <option value="MM">🇲🇲 မြန်မာ</option>
-    <option value="NP">🇳🇵 नेपाल</option>
-    <option value="KZ">🇰🇿 Қазақстан</option>
-    <option value="UZ">🇺🇿 O'zbekiston</option>
-    <option value="GE">🇬🇪 საქართველო</option>
-    <option value="AM">🇦🇲 Հայաստան</option>
-    <option value="AZ">🇦🇿 Azərbaycan</option>
-    <option value="QA">🇶🇦 قطر</option>
-    <option value="KW">🇰🇼 الكويت</option>
-    <option value="OM">🇴🇲 عُمان</option>
-    <option value="JO">🇯🇴 الأردن</option>
-    <option value="LB">🇱🇧 لبنان</option>
-    <option value="IQ">🇮🇶 العراق</option>
-    <option value="MA">🇲🇦 المغرب</option>
-    <option value="DZ">🇩🇿 الجزائر</option>
-    <option value="TN">🇹🇳 تونس</option>
-    <option value="ET">🇪🇹 ኢትዮጵያ</option>
-    <option value="TZ">🇹🇿 Tanzania</option>
-    <option value="UG">🇺🇬 Uganda</option>
-    <option value="SN">🇸🇳 Sénégal</option>
-    <option value="CI">🇨🇮 Côte d'Ivoire</option>
-    <option value="CM">🇨🇲 Cameroun</option>
-    <option value="ZM">🇿🇲 Zambia</option>
-    <option value="ZW">🇿🇼 Zimbabwe</option>
-    <option value="AO">🇦🇴 Angola</option>
-    <option value="MZ">🇲🇿 Moçambique</option>
-    <option value="RW">🇷🇼 Rwanda</option>
-    <option value="MG">🇲🇬 Madagasikara</option>
-    <option value="AL">🇦🇱 Shqipëri</option>
-    <option value="MK">🇲🇰 Северна Македонија</option>
-    <option value="BA">🇧🇦 Bosna i Hercegovina</option>
-    <option value="ME">🇲🇪 Crna Gora</option>
-    <option value="MD">🇲🇩 Moldova</option>
-    <option value="FJ">🇫🇯 Fiji</option>
-    <option value="PG">🇵🇬 Papua Niugini</option>
-    <option value="KG">🇰🇬 Кыргызстан</option>
-    <option value="TJ">🇹🇯 Тоҷикистон</option>
-    <option value="TM">🇹🇲 Türkmenistan</option>
-    <option value="BH">🇧🇭 البحرين</option>
-    <option value="PS">🇵🇸 فلسطين</option>
-    <option value="BN">🇧🇳 Brunei</option>
-    <option value="TL">🇹🇱 Timor-Leste</option>
-    <option value="MV">🇲🇻 Maldives</option>
-    <option value="MN">🇲🇳 Монгол</option>
-    <option value="BT">🇧🇹 Bhutan</option>
-    <option value="MT">🇲🇹 Malta</option>
-    <option value="AD">🇦🇩 Andorra</option>
-    <option value="MC">🇲🇨 Monaco</option>
-    <option value="LI">🇱🇮 Liechtenstein</option>
-    <option value="GT">🇬🇹 Guatemala</option>
-    <option value="CR">🇨🇷 Costa Rica</option>
-    <option value="PA">🇵🇦 Panamá</option>
-    <option value="DO">🇩🇴 República Dominicana</option>
-    <option value="JM">🇯🇲 Jamaica</option>
-    <option value="TT">🇹🇹 Trinidad and Tobago</option>
-    <option value="SV">🇸🇻 El Salvador</option>
-    <option value="HN">🇭🇳 Honduras</option>
-    <option value="BW">🇧🇼 Botswana</option>
-    <option value="NA">🇳🇦 Namibia</option>
-    <option value="MU">🇲🇺 Mauritius</option>
-    <option value="ML">🇲🇱 Mali</option>
-    <option value="NE">🇳🇪 Niger</option>
-    <option value="SD">🇸🇩 السودان</option>
-    <option value="LR">🇱🇷 Liberia</option>
-    <option value="GN">🇬🇳 Guinée</option>
-    <option value="MR">🇲🇷 موريتانيا</option>
-    <option value="SC">🇸🇨 Seychelles</option>
-    <option value="GM">🇬🇲 Gambia</option>
-    <option value="TG">🇹🇬 Togo</option>
-    <option value="BJ">🇧🇯 Bénin</option>
-    <option value="VU">🇻🇺 Vanuatu</option>
-    <option value="WS">🇼🇸 Sāmoa</option>
-    <option value="TO">🇹🇴 Tonga</option>
-    <option value="BO">🇧🇴 Bolivia</option>
-    <option value="EC">🇪🇨 Ecuador</option>
-    <option value="PY">🇵🇾 Paraguay</option>
-    <option value="UY">🇺🇾 Uruguay</option>
-    <option value="NI">🇳🇮 Nicaragua</option>
-    <option value="VE">🇻🇪 Venezuela</option>
-    <option value="CU">🇨🇺 Cuba</option>
-    <option value="BS">🇧🇸 Bahamas</option>
-    <option value="BZ">🇧🇿 Belize</option>
-    <option value="SR">🇸🇷 Suriname</option>
-    <option value="GY">🇬🇾 Guyana</option>
-    <option value="TD">🇹🇩 Tchad</option>
-    <option value="BF">🇧🇫 Burkina Faso</option>
-    <option value="SO">🇸🇴 Soomaaliya</option>
-    <option value="SS">🇸🇸 South Sudan</option>
-    <option value="CF">🇨🇫 Centrafrique</option>
-    <option value="ER">🇪🇷 Eritrea</option>
-    <option value="DJ">🇩🇯 Djibouti</option>
-    <option value="KM">🇰🇲 Comores</option>
-    <option value="ST">🇸🇹 São Tomé e Príncipe</option>
-    <option value="GW">🇬🇼 Guiné-Bissau</option>
-    <option value="GQ">🇬🇶 Guinea Ecuatorial</option>
-    <option value="CV">🇨🇻 Cabo Verde</option>
-    <option value="BB">🇧🇧 Barbados</option>
-    <option value="LC">🇱🇨 Saint Lucia</option>
-    <option value="GD">🇬🇩 Grenada</option>
-    <option value="VC">🇻🇨 Saint Vincent</option>
-    <option value="AG">🇦🇬 Antigua and Barbuda</option>
-    <option value="DM">🇩🇲 Dominica</option>
-    <option value="KN">🇰🇳 Saint Kitts and Nevis</option>
-    <option value="NR">🇳🇷 Nauru</option>
-    <option value="TV">🇹🇻 Tuvalu</option>
-    <option value="KI">🇰🇮 Kiribati</option>
-    <option value="MH">🇲🇭 Marshall Islands</option>
-    <option value="FM">🇫🇲 Micronesia</option>
-    <option value="PW">🇵🇼 Palau</option>
-    <option value="SB">🇸🇧 Solomon Islands</option>
-    <option value="SY">🇸🇾 سوريا</option>
-    <option value="YE">🇾🇪 اليمن</option>
-    <option value="IR">🇮🇷 ایران</option>
-    <option value="CY">🇨🇾 Κύπρος</option>
-    <option value="EE">🇪🇪 Eesti</option>
-    <option value="LU">🇱🇺 Lëtzebuerg</option>
-    <option value="GU">🇬🇺 Guam</option>
-    <option value="JE">🇯🇪 Jersey</option>
-    <option value="SM">🇸🇲 San Marino</option>
-    <option value="PR">🇵🇷 Puerto Rico</option>
+  <select id="regionSel" class="region-sel" title="选择语言 / Language">
+    <option value="zh">中文（简体）</option>
+    <option value="zht">繁體中文</option>
+    <option value="en">English</option>
+    <option value="ja">日本語</option>
+    <option value="ko">한국어</option>
+    <option value="de">Deutsch</option>
+    <option value="fr">Français</option>
+    <option value="es">Español</option>
+    <option value="pt">Português</option>
+    <option value="it">Italiano</option>
+    <option value="nl">Nederlands</option>
+    <option value="ru">Русский</option>
+    <option value="th">ไทย</option>
+    <option value="vi">Tiếng Việt</option>
+    <option value="id">Bahasa Indonesia</option>
+    <option value="tr">Türkçe</option>
+    <option value="ar">العربية</option>
+    <option value="he">עברית</option>
+    <option value="pl">Polski</option>
+    <option value="cs">Čeština</option>
+    <option value="da">Dansk</option>
+    <option value="sv">Svenska</option>
+    <option value="fi">Suomi</option>
+    <option value="no">Norsk</option>
+    <option value="el">Ελληνικά</option>
   </select>
 </div>
 <div class="wxbg" id="wxBg">
@@ -1598,42 +1438,26 @@ TW:["Google","YouTube","Facebook","PChome","momo","Shopee TW","PTT","Dcard","中
 HK:["Google","YouTube","Facebook","HKTVmall","OpenRice","ViuTV","TVB","HK01","SCMP","MTR","HSBC HK","HK Gov"],
 SG:["Google","YouTube","Facebook","Shopee SG","Lazada SG","Grab","Mediacorp","Straits Times","DBS","Singapore Airlines","Singapore Gov","FairPrice"],
 };
-// 小产品实验室主页：钉在首页快捷直达最前面（仅 CN 默认区，用户点 × 可取消，恢复默认可找回）
+// 小产品实验室主页：钉在首页快捷直达最前面（仅中文界面，用户点 × 可取消，恢复默认可找回）
 const TINYLAB = [
 {n:"tinyplab.com",u:"https://tinyplab.com",d:"tinyplab.com"},
 ];
 let onlyDownloadable = false;
-let activeRegion = "";
+let activeLang = "zh";
 let exactUrls = new Set();
-// 当前语言（由 activeRegion 派生，全局唯一真相）
-function currentLang(){ return COUNTRY_LANG[activeRegion] || "zh"; }
+// 当前界面语言（右上角选择器只代表语言，不分国家）
+function currentLang(){ return activeLang; }
 function t(key){
   const lang = currentLang();
   const dict = I18N[lang] || I18N.zh;
   return dict[key] || I18N.en[key] || I18N.zh[key] || key;
-}
-// 浏览器语言 -> 国家代码
-function langToCountry(){
-  const lang = (navigator.language || "en").toLowerCase();
-  const map = {
-    "zh-cn":"CN","zh-sg":"SG","zh-hk":"HK","zh-tw":"TW","zh":"CN",
-    "en-us":"US","en-gb":"GB","en-ca":"CA","en-au":"AU","en-nz":"NZ","en-ie":"IE","en":"US",
-    "ja":"JP","ko":"KR","de":"DE","fr":"FR","it":"IT","es-mx":"MX","es-ar":"AR","es":"ES",
-    "pt-br":"BR","pt":"PT","nl-be":"BE","nl":"NL","ru":"RU","th":"TH","vi":"VN","id":"ID","ms":"MY",
-    "tr":"TR","ar-sa":"SA","ar-ae":"AE","ar-eg":"EG","ar":"SA","he":"IL","pl":"PL","cs":"CZ",
-    "da":"DK","sv":"SE","fi":"FI","no":"NO","el":"GR",
-    "hu":"HU","ro":"RO","uk":"UA","hr":"HR","lt":"LT","lv":"LV","sl":"SI","is":"IS","bg":"BG","sr":"RS","es-cl":"CL","es-co":"CO","es-pe":"PE","ur":"PK","bn":"BD","si":"LK","km":"KH","my":"MM","ne":"NP","sw":"KE","en-ng":"NG","en-gh":"GH","en-ke":"KE","en-pk":"PK","en-bd":"BD","en-lk":"LK","en-mm":"MM","en-np":"NP","en-kh":"KH","kk":"KZ","uz":"UZ","ka":"GE","hy":"AM","az":"AZ","ar-qa":"QA","ar-kw":"KW","ar-om":"OM","ar-jo":"JO","ar-lb":"LB","ar-iq":"IQ","ar-ma":"MA","ar-dz":"DZ","ar-tn":"TN","am":"ET","sw-tz":"TZ","fr-sn":"SN","fr-ci":"CI","fr-cm":"CM","en-zm":"ZM","en-zw":"ZW","pt-ao":"AO","pt-mz":"MZ","rw":"RW","mg":"MG","sq":"AL","mk":"MK","bs":"BA","en-fj":"FJ","en-pg":"PG","ky":"KG","tg":"TJ","tk":"TM","ar-bh":"BH","ar-ps":"PS","ms-bn":"BN","pt-tl":"TL","mn":"MN","dz":"BT","mt":"MT","ca":"AD","fr-mc":"MC","de-li":"LI","es-gt":"GT","es-cr":"CR","es-pa":"PA","es-do":"DO","en-jm":"JM","en-tt":"TT","es-sv":"SV","es-hn":"HN","en-bw":"BW","en-na":"NA","en-mu":"MU","fr-ml":"ML","fr-ne":"NE","ar-sd":"SD","en-lr":"LR","fr-gn":"GN","ar-mr":"MR","en-sc":"SC","en-gm":"GM","fr-tg":"TG","fr-bj":"BJ","en-vu":"VU","en-ws":"WS","en-to":"TO","dv":"MV","es-bo":"BO","es-ec":"EC","es-py":"PY","es-uy":"UY","es-ni":"NI","es-ve":"VE","es-cu":"CU","en-bs":"BS","en-bz":"BZ","nl-sr":"SR","en-gy":"GY","fr-td":"TD","fr-bf":"BF","so":"SO","en-ss":"SS","fr-cf":"CF","ti":"ER","fr-dj":"DJ","fr-km":"KM","pt-st":"ST","pt-gw":"GW","es-gq":"GQ","pt-cv":"CV","en-bb":"BB","en-lc":"LC","en-gd":"GD","en-vc":"VC","en-ag":"AG","en-dm":"DM","en-kn":"KN","en-nr":"NR","en-tv":"TV","en-ki":"KI","en-mh":"MH","en-fm":"FM","en-pw":"PW","en-sb":"SB","ar-sy":"SY","ar-ye":"YE","fa":"IR","et":"EE","lb":"LU"
-  };
-  if(map[lang]) return map[lang];
-  const base = lang.split("-")[0];
-  return map[base] || "";
 }
 const fuse = new Fuse(SITES, { keys:[{name:"name",weight:.4},{name:"kw",weight:.35},{name:"desc",weight:.15},{name:"cat",weight:.1}], threshold:.45, ignoreLocation:true });
 
 const chipsEl = document.getElementById("chips");
 const CAT_KEYS = {"装机必备":"cat_essentials","AI 工具":"cat_ai","办公效率":"cat_office","开发工具":"cat_dev","设计创意":"cat_design","学习教育":"cat_edu","金融投资":"cat_finance","影音娱乐":"cat_media","常用软件":"cat_software","社交社区":"cat_social","购物消费":"cat_shop","生活服务":"cat_life","阅读创作":"cat_read","常用网站":"cat_web","新闻资讯":"cat_news","政府官网":"cat_gov"};
 CATS.forEach(c => { const s=document.createElement("span"); s.textContent=c; s.dataset.catkey=CAT_KEYS[c]||""; s.onclick=()=>{document.getElementById("q").value=c; doSearch();}; chipsEl.appendChild(s); });
-// 搜索框前置筛选：平台下拉 + 可下载开关；右上角地区选择
+// 右上角语言选择（只代表界面语言，不分国家）
 const regionSel = document.getElementById("regionSel");
 // 快捷直达站名的英文映射
 const SITE_EN = {"亚马逊":"Amazon","微信 PC 版":"WeChat PC","Chrome 浏览器":"Chrome","哔哩哔哩":"Bilibili","抖音":"TikTok","小红书":"Xiaohongshu","京东":"JD.com","向日葵远程":"Sunlogin","火绒安全":"Huorong","加拿大政府":"Government of Canada"};
@@ -1671,21 +1495,28 @@ function applyLang(){
 }
 regionSel.onchange = () => {
   const v = regionSel.value;
-  try{ localStorage.setItem("rg_region", v); }catch(e){}
+  try{ localStorage.setItem("rg_lang", v); }catch(e){}
   // PWA 下 select 切换可能不触发重渲染，直接带参数刷新最稳
   const url = new URL(location.href);
-  if(v) url.searchParams.set("country", v); else url.searchParams.delete("country");
+  url.searchParams.set("lang", v);
+  url.searchParams.delete("country");
   location.href = url.toString();
 };
-// 初始化：URL 参数 > localStorage > 浏览器语言自动检测
+// 初始化语言：URL 参数 > localStorage > 旧国家偏好迁移 > 浏览器语言
 try{
-  const urlCountry = new URLSearchParams(location.search).get("country");
-  const saved = localStorage.getItem("rg_region");
+  const params = new URLSearchParams(location.search);
+  const valid = v => !!(v && I18N[v]);
   let init = "";
-  if(urlCountry && regionSel.querySelector(`option[value="${urlCountry}"]`)){ init = urlCountry; }
-  else if(saved !== null && regionSel.querySelector(`option[value="${saved}"]`)){ init = saved; }
-  else { const auto = langToCountry(); if(auto && regionSel.querySelector(`option[value="${auto}"]`)){ init = auto; } }
-  if(init){ activeRegion = init; regionSel.value = init; }
+  if(valid(params.get("lang"))) init = params.get("lang");
+  else if(valid(COUNTRY_LANG[params.get("country")])) init = COUNTRY_LANG[params.get("country")];
+  else if(valid(localStorage.getItem("rg_lang"))) init = localStorage.getItem("rg_lang");
+  else if(valid(COUNTRY_LANG[localStorage.getItem("rg_region")])) init = COUNTRY_LANG[localStorage.getItem("rg_region")];
+  else {
+    const bl = (navigator.language || "zh").toLowerCase();
+    init = (bl.startsWith("zh-tw") || bl.startsWith("zh-hk") || bl.startsWith("zh-mo")) ? "zht" : bl.split("-")[0];
+    if(!valid(init)) init = "zh";
+  }
+  activeLang = init; regionSel.value = init;
 }catch(e){}
 // 主题：默认自动跟随系统，用户可点顶栏按钮在 自动/白天/夜晚 间切换，选择存 localStorage
 const themeBtn = document.getElementById("themeBtn");
@@ -1710,7 +1541,7 @@ document.getElementById("topnav").addEventListener("click", e => {
   const a = e.target.closest("a"); if(!a) return; e.preventDefault();
   const k = a.dataset.nav, qEl = document.getElementById("q");
   if(k === "home"){
-    qEl.value = ""; activeRegion = ""; regionSel.value = "";
+    qEl.value = "";
     onlyDownloadable = false;
     history.replaceState(null, "", location.pathname);
     render([], ""); buildNav(); window.scrollTo({top:0, behavior:"smooth"});
@@ -1746,14 +1577,12 @@ function render(list, q){
   const box = document.getElementById("results");
   const quickEl = document.querySelector(".quick");
   if(quickEl) quickEl.style.display = q ? "none" : "";
-  if(!q){ const lang3 = COUNTRY_LANG[activeRegion] || "zh"; const hintT = {zh:"⬆ 在上面输入需求，或点分类看看收录了什么",zht:"⬆ 在上面輸入需求，或點分類看看收錄了什麼",en:"⬆ Search above, or browse categories",ja:"⬆ 上で検索、またはカテゴリーを見る",ko:"⬆ 위에서 검색하거나 카테고리 보기",de:"⬆ Oben suchen oder Kategorien ansehen",fr:"⬆ Recherchez ci-dessus ou parcourez les catégories",es:"⬆ Busca arriba o explora las categorías",pt:"⬆ Pesquise acima ou explore as categorias"}[lang3] || "⬆ Search above, or browse categories"; box.innerHTML = `<div class="meta">${hintT}</div>`; return; }
-  if(!list.length){ const lang6 = COUNTRY_LANG[activeRegion] || "zh"; const emptyT = {zh:`没搜到"${q}"相关的站<br><br>我们只收录人工验过的站，覆盖面还在扩充中`,zht:`沒搜到"${q}"相關的站<br><br>我們只收錄人工驗過的站，覆蓋面還在擴充中`,en:`No results for "${q}"<br><br>We only list manually verified sites, coverage is growing`}[lang6] || `No results for "${q}"<br><br>We only list manually verified sites, coverage is growing`; box.innerHTML = `<div class="empty">${emptyT}</div>`; return; }
+  if(!q){ const lang3 = activeLang; const hintT = {zh:"⬆ 在上面输入需求，或点分类看看收录了什么",zht:"⬆ 在上面輸入需求，或點分類看看收錄了什麼",en:"⬆ Search above, or browse categories",ja:"⬆ 上で検索、またはカテゴリーを見る",ko:"⬆ 위에서 검색하거나 카테고리 보기",de:"⬆ Oben suchen oder Kategorien ansehen",fr:"⬆ Recherchez ci-dessus ou parcourez les catégories",es:"⬆ Busca arriba o explora las categorías",pt:"⬆ Pesquise acima ou explore as categorias"}[lang3] || "⬆ Search above, or browse categories"; box.innerHTML = `<div class="meta">${hintT}</div>`; return; }
+  if(!list.length){ const lang6 = activeLang; const emptyT = {zh:`没搜到"${q}"相关的站<br><br>我们只收录人工验过的站，覆盖面还在扩充中`,zht:`沒搜到"${q}"相關的站<br><br>我們只收錄人工驗過的站，覆蓋面還在擴充中`,en:`No results for "${q}"<br><br>We only list manually verified sites, coverage is growing`}[lang6] || `No results for "${q}"<br><br>We only list manually verified sites, coverage is growing`; box.innerHTML = `<div class="empty">${emptyT}</div>`; return; }
   // 赞助位置顶并标注，其余按推荐指数排序
   list.sort((a,b)=>((b.url==="https://tinylabpro.com"?1:0)-(a.url==="https://tinylabpro.com"?1:0)) || ((b.sponsored?1:0)-(a.sponsored?1:0)) || ((exactUrls.has(b.url)?1:0)-(exactUrls.has(a.url)?1:0)) || ((b.official?1:0)-(a.official?1:0)) || (b.rating-a.rating));
-  const scope = activeRegion ? `在${COUNTRY_NAMES[activeRegion]||activeRegion}` : "";
-  const hasForeign = !!activeRegion && list.some(s => s.region !== activeRegion);
-  const lang5 = COUNTRY_LANG[activeRegion] || "zh";
-  const foundT = {zh:(hasForeign ? `找到 ${list.length} 个亲测过的站（含全球结果）` : `${scope}找到 ${list.length} 个亲测过的站`),zht:(hasForeign ? `找到 ${list.length} 個親測過的站（含全球結果）` : `${scope}找到 ${list.length} 個親測過的站`),en:(hasForeign ? `${list.length} verified sites (incl. global results)` : `${list.length} verified sites${activeRegion?' in '+activeRegion:''}`),ja:`${list.length} 件の検証済みサイト`,ko:`검증된 사이트 ${list.length}개`,de:`${list.length} geprüfte Seiten`,fr:`${list.length} sites vérifiés`,es:`${list.length} sitios verificados`,pt:`${list.length} sites verificados`}[lang5] || `${list.length} verified sites`;
+  const lang5 = activeLang;
+  const foundT = {zh:`找到 ${list.length} 个亲测过的站`,zht:`找到 ${list.length} 個親測過的站`,en:`${list.length} verified sites`,ja:`${list.length} 件の検証済みサイト`,ko:`검증된 사이트 ${list.length}개`,de:`${list.length} geprüfte Seiten`,fr:`${list.length} sites vérifiés`,es:`${list.length} sitios verificados`,pt:`${list.length} sites verificados`}[lang5] || `${list.length} verified sites`;
   const meta = `<div class="meta">${foundT}</div>`;
   // 补充翻译键（用全局 t()）
   const priceT = s => s.price === "免费" ? t("price_free") : s.price;
@@ -1772,33 +1601,21 @@ function render(list, q){
       </div>
       <button type="button" class="pin-btn${isPinned(s.url)?" on":""}" data-pin="${encodeURIComponent(s.url)}" aria-label="pin">📌</button>
     </div>`;
-  // 全部模式按国家分组；卡片列数随可用宽度调整
-  if(!activeRegion){
-    const groups = {};
-    list.forEach(s => { const c = s.region || "CN"; (groups[c] = groups[c] || []).push(s); });
-    const order = Object.keys(groups).sort((a,b) => groups[b].length - groups[a].length);
-    box.innerHTML = meta + order.map(c =>
-      `<div class="country-group"><div class="country-head">${COUNTRY_NAMES[c]||c} · ${groups[c].length}个</div><div class="cards-grid">` +
-      groups[c].map((s,i) => cardHtml(s,i)).join("") + `</div></div>`
-    ).join("");
-  } else {
-    box.innerHTML = meta + `<div class="cards-grid">` + list.map((s,i)=>cardHtml(s,i)).join("") + `</div>`;
-  }
+  box.innerHTML = meta + `<div class="cards-grid">` + list.map((s,i)=>cardHtml(s,i)).join("") + `</div>`;
   updateFreqTip(list);
 }
 function doSearch(){
   const q = document.getElementById("q").value.trim();
   exactUrls = new Set();
-  if(!q && !onlyDownloadable && !activeRegion){ render([], ""); return; }
+  if(!q && !onlyDownloadable){ render([], ""); return; }
   let res = q ? fuse.search(q).map(r=>r.item) : [...SITES];
   // 分类直达：查询词本身是分类名（或 ai/人工智能 等别名）时只给该分类，不走模糊搜索，避免 AIA 友邦、华泰这类名字带 ai 的站被误捞
   const flatQ = q.toLowerCase().replace(/[\s　]+/g, "");
   const catDirect = q ? (CATS.find(c => c.toLowerCase().replace(/[\s　]+/g, "") === flatQ) || (flatQ === "ai" || flatQ === "人工智能" || flatQ === "人工智能工具" || flatQ === "智能工具" ? "AI 工具" : null)) : null;
   if(catDirect){
     res = SITES.filter(s => s.cat === catDirect);
-    if(activeRegion){ const inR = res.filter(s => s.region === activeRegion); if(inR.length) res = inR; }
   } else if(q){
-    // 名称直达：名字/关键词精确命中的站优先且不被地区过滤掉；其余结果地区内有就只显示地区内，没有才回退全球，避免按名搜外国站搜不到
+    // 名称直达：名字/关键词精确命中的站排最前面
     const ql = q.toLowerCase();
     const qCore = ql.replace(/(下载|官网|官方网站|官方|最新版|安卓版|手机版|电脑版|中文版|免费|浏览器)+$/g, "").trim() || ql;
     const cjk = /[\u4e00-\u9fff]/.test(qCore);
@@ -1815,15 +1632,7 @@ function doSearch(){
       const exactSet = new Set(exact.map(s => s.url));
       const head = exact;
       const tail = res.filter(s => !exactSet.has(s.url));
-      if(activeRegion){
-        const tailIn = tail.filter(s => s.region === activeRegion);
-        res = [...head, ...(tailIn.length ? tailIn : tail)];
-      } else {
-        res = [...head, ...tail];
-      }
-    } else if(activeRegion){
-      const inRegion = res.filter(s => s.region === activeRegion);
-      if(inRegion.length) res = inRegion;
+      res = [...head, ...tail];
     }
     // 空结果兜底：去尾部泛词/换同义词重试，再不行用子串兜底
     if(!res.length){
@@ -1839,10 +1648,7 @@ function doSearch(){
         const c2 = core.length >= 2 ? core : flatQ;
         res = SITES.filter(s => (s.name + " " + (s.kw || "") + " " + s.cat + " " + (s.desc || "")).toLowerCase().includes(c2));
       }
-      if(activeRegion && res.length){ const inR2 = res.filter(s => s.region === activeRegion); if(inR2.length) res = inR2; }
     }
-  } else if(activeRegion){
-    res = res.filter(s => s.region === activeRegion);
   }
   if(onlyDownloadable && !q){ res = res.filter(s => s.dl); }
   // 自家置顶：小产品实验室在任何搜索/分类/模块结果里都出现并排第一
@@ -1860,7 +1666,7 @@ async function maybeFind(q){
   findTried.add(q);
   const box = document.getElementById("results");
   if(!box) return;
-  const lang = COUNTRY_LANG[activeRegion] || "zh";
+  const lang = activeLang;
   const en = lang !== "zh" && lang !== "zht";
   const div = document.createElement("div");
   div.className = "find-note";
@@ -2085,7 +1891,7 @@ document.addEventListener("click", e => {
 });
 function loadFreqNo(){ try{ const v = JSON.parse(localStorage.getItem("rg_freq_no") || "{}"); return v && typeof v === "object" ? v : {}; }catch(e){ return {}; } }
 function inQuickDefault(url){
-  const rc = activeRegion || "CN";
+  const rc = ({zh:"CN",zht:"TW",en:"US",ja:"JP",ko:"KR"})[activeLang] || "US";
   if(rc === "CN" && TINYLAB.some(p => p.u === url)) return true;
   const names = QUICK[rc];
   let list;
@@ -2098,7 +1904,7 @@ function updateFreqTip(list){
   const el = document.getElementById("freqTip");
   if(!el) return;
   const f = loadFreq(); const no = loadFreqNo(); const now = Date.now();
-  const lang = COUNTRY_LANG[activeRegion] || "zh";
+  const lang = activeLang;
   let best = null, bestC = 2;
   (list || []).forEach(s => {
     const en = f[s.url];
@@ -2158,22 +1964,21 @@ function buildNav(){
   anchors.innerHTML = ""; cats.innerHTML = "";
   CATS.forEach((c, idx) => {
     let list = SITES.filter(s => s.cat === c);
-    if(activeRegion){ list = list.filter(s => s.region === activeRegion); }
     if(!list.length) return;
     const aid = "cat-" + idx;
     const a = document.createElement("a"); a.href = "#"+aid; a.textContent = catT(c) + " " + list.length; anchors.appendChild(a);
     const div = document.createElement("div"); div.className = "cat-block"; div.id = aid;
-    const lang2 = COUNTRY_LANG[activeRegion] || "zh";
+    const lang2 = activeLang;
     const cntT = {zh:"个站",zht:"個站",en:"sites",ja:"サイト",ko:"개 사이트",de:"Seiten",fr:"sites",es:"sitios",pt:"sites",it:"siti",nl:"sites",ru:"сайтов",th:"เว็บ",vi:"trang",id:"situs",tr:"site",ar:"موقع",he:"אתרים",pl:"stron",cs:"webů",da:"sider",sv:"sidor",fi:"sivua",no:"sider",el:"ιστότοποι"}[lang2] || "sites";
     div.innerHTML = `<h3>${catT(c)}<span class="cnt">${list.length} ${cntT}</span></h3><div class="site-grid">` +
       list.map(s => `<div class="sitem"><a href="${s.url}" target="_blank" rel="noopener">${s.icon?`<img class="sic" src="./icons/${s.icon}" alt="" loading="lazy" onerror="this.remove()">`:`<span class="sic globe">🌍</span>`}<span class="stext"><span class="sname">${s.name}</span></span></a><button type="button" class="pin-btn${isPinned(s.url)?" on":""}" data-pin="${encodeURIComponent(s.url)}" aria-label="pin">📌</button></div>`).join("") + `</div>`;
     cats.appendChild(div);
   });
-  // 快捷直达：钉选的书签排最前面（金边 + × 可取消），其后是按地区默认
+  // 快捷直达：钉选的书签排最前面（金边 + × 可取消），其后是按语言默认
   const qg = document.getElementById("quickGrid");
   if(qg){
-    const rc = activeRegion || "CN";
-    const lang4 = COUNTRY_LANG[activeRegion] || "zh";
+    const rc = ({zh:"CN",zht:"TW",en:"US",ja:"JP",ko:"KR"})[activeLang] || "US";
+    const lang4 = activeLang;
     const pins = loadPins();
     const pinTiles = [];
     pins.forEach((p, i) => {
