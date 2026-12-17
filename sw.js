@@ -1,6 +1,6 @@
 // 认官网 Service Worker：页面网络优先（保证永远是最新版），静态资源缓存优先加速二次打开。
-const CACHE = "rgw-v1";
-const CORE = ["/", "/index.html", "/sites.js", "/fuse.min.js", "/logo.svg", "/logo.png", "/manifest.webmanifest", "/icon-192.png", "/icon-512.png"];
+const CACHE = "rgw-v2";
+const CORE = ["/", "/index.html", "/sites.js", "/pinyin.js", "/fuse.min.js", "/logo.svg", "/logo.png", "/manifest.webmanifest", "/icon-192.png", "/icon-512.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(
