@@ -10,7 +10,7 @@ RGW (认官网) is a curated directory of official websites — every single one
 
 ## Stats
 
-- **13113** verified official websites
+- **13120** verified official websites
 - **16** categories (Essentials, AI Tools, Productivity, Dev Tools…)
 - Chinese / English UI (follows your system language by default)
 
