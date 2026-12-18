@@ -37,7 +37,7 @@ export function matchByDesc(desc) {
     const nameLow = name.toLowerCase();
     let hit = 0;
     if (nameLow === coreLow) hit = 3;
-    else if (nameLow.includes(coreLow) || coreLow.includes(nameLow)) hit = 2;
+    else if ((nameLow.length >= 3 || /[^\x00-\x7f]/.test(nameLow)) && (coreLow.length >= 3 || /[^\x00-\x7f]/.test(coreLow)) && (nameLow.includes(coreLow) || coreLow.includes(nameLow))) hit = 2;
     else if (latin && latin.split(" ").some((w) => w === coreLow || (coreLow.length >= 3 && w.includes(coreLow)))) hit = 1;
     if (hit && (!best || hit > best.hit)) best = { name, host, url: HOSTS[host] ? HOSTS[host][1] : "https://" + host, hit };
   }
